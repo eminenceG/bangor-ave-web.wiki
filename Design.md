@@ -43,3 +43,9 @@ Twitter: login
 ---
 Class Diagram:
 ![Class Diagram](https://github.com/eminenceG/BangorAveWeb/blob/jiabo/ClassDiagramTeam6.jpg)
+
+
+Sequence Diagram:
+![sequence diagram](https://github.com/eminenceG/BangorAveWeb/blob/jianliao/team6-sequence-diagram.jpg)
+
+
