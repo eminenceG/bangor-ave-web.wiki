@@ -46,6 +46,6 @@ Class Diagram:
 
 
 Sequence Diagram:
-![sequence diagram](https://github.com/eminenceG/BangorAveWeb/blob/jianliao/team6-sequence-diagram.jpg)
+![sequence diagram](https://github.com/eminenceG/bangor-ave-web/blob/master/SequenceDiagram.jpg?raw=true)
 
 
