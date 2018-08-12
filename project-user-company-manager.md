@@ -24,3 +24,7 @@ After the company has been created, you will be directed to the company profile 
 Click the Company List tab in the Nav Bar, you will see a list of company created by all company managers. You are able to see you company in the list.
 
 ![alt text](./image/company-manager/company-list.jpg "Initialize profile")
+
+## Delete company
+
+In the company profile page, you are able to delte the company you created. Clicking the delete button can delete this company, then you will be redirected to the page where you can create a new company.
