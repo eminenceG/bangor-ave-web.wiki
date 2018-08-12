@@ -1,0 +1,5 @@
+### User can also search for jobs on the Internet whose data provided by our external API.
+
+* The user can do it without loging in, then he/she can choose the **Start searching jobs** button on the homepage.
+* Then the page will show him a navbar with an input field. The user can search jobs by input name here. Say if the user input **"doctor"** here, and click **Search** button, then the page will render the user a list top 10 most relevant jobs which is fetched by external API. 
+* Then the user can also click on the jobs in the list so as to show **details** of the jobs. The details include overview of the job, like the Open & closing dates, Salary, Work schedule, location of the job with a Google map, requirements and duties of the job, on the bottom, the user can also see News related to this job location, which are also fetched by external API.
