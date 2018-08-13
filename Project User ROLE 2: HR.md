@@ -22,7 +22,7 @@ In the *My Jobs* tab, the HR is able to see all jobs he posted and create new jo
 
 ## View company list
 
-In the company tab, the user is able to view all companies.
+In the company tab, the user is able to view all companies. In each company card, the user is able to see the jobs of this company.
 
 ## View job list
 

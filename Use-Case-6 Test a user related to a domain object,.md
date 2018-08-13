@@ -1,9 +1,9 @@
 ## View domain objects
 
 ### View all companies
-You are able to view all the companies created by the company managers in our website by clicking the Company List tab in the Nav Bar. 
+You are able to view all the companies created by the company managers in our website by clicking the Company List tab in the Nav Bar. Y
 
-You can view a list of company cards which contain basic information about the company.
+You can view a list of company cards which contain basic information about the company. You can view the jobs of this company by clicking *See Jobs* button.
 
 ![alt text](./image/use-case-5/company-list.jpg "Check friends")
 

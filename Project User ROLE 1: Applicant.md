@@ -18,7 +18,7 @@ In the friend tab, the user is able to view all friends.
 
 ## View company list
 
-In the company tab, the user is able to view all companies.
+In the company tab, the user is able to view all companies. In each company card, the user is able to see the jobs of this company.
 
 ## View job list
 
