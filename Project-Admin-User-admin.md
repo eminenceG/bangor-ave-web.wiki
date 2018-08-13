@@ -1,0 +1,3 @@
+* Admin user is resoponsible for managing all the users on the website.
+* Admin has most basic functions just like other types of users. In the **self center**.  He/she can view his/her own profile. Clicking the **User List** he/she can view all users in the website and choose to chat with them and view their profile. He/She can also view all jobs and companies by clicking **Jobs** and **Companies** on the navbar. Also he/she can search jobs by clicking **Search job**.
+* This users's special function is that she/he can create, delete and update all users and view all users' information.by clicking **UserList** on the navbar. 
