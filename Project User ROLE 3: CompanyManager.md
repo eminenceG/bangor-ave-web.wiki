@@ -28,3 +28,4 @@ Click the Company List tab in the Nav Bar, you will see a list of company create
 ## Delete company
 
 In the company profile page, you are able to delte the company you created. Clicking the delete button can delete this company, then you will be redirected to the page where you can create a new company.
+】w
